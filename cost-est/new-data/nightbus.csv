@@ -1,0 +1,4 @@
+type,from,to,mins,euros_low,euros_high,notes
+nightbus,toulouse,zaragoza,5:45,,,36eur
+nightbus,brasov,chisinau,7:40,,,30eur
+nightbus,alesund,oslo,9:00,,,76eur
