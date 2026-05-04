@@ -11,6 +11,10 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "haversine-distance": "^1.2.4",
     "neat-csv": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.8.0"
   }
 }
