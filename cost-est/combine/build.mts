@@ -152,8 +152,12 @@ for (const data of await neatCsv(edgesCsv)) {
           countryToTrainPricePerKm[to.country][1]) /
         2;
 
-      minEuros = Math.round(meanAdvCostPerKm * km);
-      maxEuros = Math.round(meanDayCostPerKm * km);
+      // maxes out at about +50eur for FR<->GB
+      const extraEurosForCrossBorder =
+        from.country === to.country ? 0 : 400 * meanDayCostPerKm ** 1.5;
+
+      minEuros = Math.round(meanAdvCostPerKm * km + extraEurosForCrossBorder);
+      maxEuros = Math.round(meanDayCostPerKm * km + extraEurosForCrossBorder);
     }
   }
 
@@ -162,7 +166,7 @@ for (const data of await neatCsv(edgesCsv)) {
       data.type,
       data.from,
       data.to,
-      mins,
+      mins + 5,
       minEuros,
       maxEuros,
       data.caveats,
