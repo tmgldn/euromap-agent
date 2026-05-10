@@ -1,66 +1,56 @@
-import csv
-
-from dijkstra_search import dijkstra_search
-from travel_graph import EdgeData, TravelGraph
-
-
-def create_travel_graph() -> TravelGraph:
-    travel_graph = TravelGraph()
-    with open("edges.csv", "r") as f:
-        reader = csv.DictReader(f)
-        for row in reader:
-            travel_graph.add_edge(row)
-    return travel_graph
-
-
-ALPHA = 0.5
-
-# this is to balance alpha=0.5 to be a reasonable balance between minutes and euros
-EQUILIBRIUM_COEFFICIENT = 2.5
+import json
+import random
+from graph import load_travel_graph, EdgeData, NodeData
+from agent import (
+    BeelineAgent,
+    DistanceFirstAgent,
+    MajorHubsAgent,
+    OnTheMoveAgent,
+    OptimalCostAgent,
+    OptimalTimeAgent,
+    SpeedFirstAgent,
+)
 
 
-def get_weight(minutes: int, euros: float):
-    return ALPHA * minutes + ((1 - ALPHA) * EQUILIBRIUM_COEFFICIENT) * euros
+class CustomJSONEncoder(json.JSONEncoder):
+    def default(self, o):
+        if isinstance(o, EdgeData):
+            return o.toJSON()
+        if isinstance(o, NodeData):
+            return o.toJSON()
+        return super().default(o)
 
 
-def use_mean_price(edge_data: EdgeData) -> float:
-    return get_weight(
-        edge_data.x_mins, (edge_data.x_euros_low + edge_data.x_euros_high) / 2.0
+def main():
+    random.seed(123)
+    graph = load_travel_graph("edges.csv", "nodes.csv")
+    start_id = "madrid"
+    destination_id = "amsterdam"
+    start = graph.get_node(start_id)
+    destination = graph.get_node(destination_id)
+    print(f"{start_id}->{destination_id}\n")
+    BUDGET = 10000.0
+    print("BeelineAgent", BeelineAgent().race(graph, start, destination, BUDGET))
+    print("MajorHubsAgent", MajorHubsAgent().race(graph, start, destination, BUDGET))
+    print(
+        "DistanceFirstAgent",
+        DistanceFirstAgent().race(graph, start, destination, BUDGET),
+    )
+    print("OnTheMoveAgent", OnTheMoveAgent().race(graph, start, destination, BUDGET))
+    print("SpeedFirstAgent", SpeedFirstAgent().race(graph, start, destination, BUDGET))
+    print(
+        "OptimalTimeAgent", OptimalTimeAgent().race(graph, start, destination, BUDGET)
+    )
+    print(
+        "OptimalCostAgent", OptimalCostAgent().race(graph, start, destination, BUDGET)
     )
 
 
-def use_max_price(edge_data: EdgeData) -> float:
-    return get_weight(edge_data.x_mins, edge_data.x_euros_high)
+def format_duration(minutes: int) -> str:
+    hours = minutes // 60
+    mins = minutes % 60
+    return f"{hours}h{mins:02d}m"
 
 
-def use_min_price(edge_data: EdgeData) -> float:
-    return get_weight(edge_data.x_mins, edge_data.x_euros_low)
-
-
-def check_mean():
-    path, cost = dijkstra_search(
-        create_travel_graph(), "london", "munich", calc_cost=use_mean_price
-    )
-    print("-- mean --")
-    print(f"Path: {path}, Total cost: {cost}")
-
-
-def check_max():
-    path, cost = dijkstra_search(
-        create_travel_graph(), "london", "munich", calc_cost=use_max_price
-    )
-    print("-- max --")
-    print(f"Path: {path}, Total cost: {cost}")
-
-
-def check_min():
-    path, cost = dijkstra_search(
-        create_travel_graph(), "london", "munich", calc_cost=use_min_price
-    )
-    print("-- min --")
-    print(f"Path: {path}, Total cost: {cost}")
-
-
-check_min()
-check_mean()
-check_max()
+if __name__ == "__main__":
+    exit(main())
