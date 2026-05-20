@@ -4,11 +4,11 @@ from graph import load_travel_graph, EdgeData, NodeData
 from agent import (
     BeelineAgent,
     DistanceFirstAgent,
+    HybridAgent,
     MajorHubsAgent,
     OnTheMoveAgent,
-    OptimalCostAgent,
-    OptimalTimeAgent,
     SpeedFirstAgent,
+    OptimalTimeAgent,
 )
 
 
@@ -30,20 +30,16 @@ def main():
     destination = graph.get_node(destination_id)
     print(f"{start_id}->{destination_id}\n")
     BUDGET = 10000.0
-    print("BeelineAgent", BeelineAgent().race(graph, start, destination, BUDGET))
-    print("MajorHubsAgent", MajorHubsAgent().race(graph, start, destination, BUDGET))
-    print(
-        "DistanceFirstAgent",
-        DistanceFirstAgent().race(graph, start, destination, BUDGET),
-    )
-    print("OnTheMoveAgent", OnTheMoveAgent().race(graph, start, destination, BUDGET))
-    print("SpeedFirstAgent", SpeedFirstAgent().race(graph, start, destination, BUDGET))
-    print(
-        "OptimalTimeAgent", OptimalTimeAgent().race(graph, start, destination, BUDGET)
-    )
-    print(
-        "OptimalCostAgent", OptimalCostAgent().race(graph, start, destination, BUDGET)
-    )
+    for agent_str, Agent in [
+        ("BeelineAgent", BeelineAgent),
+        ("MajorHubsAgent", MajorHubsAgent),
+        ("DistanceFirstAgent", DistanceFirstAgent),
+        ("OnTheMoveAgent", OnTheMoveAgent),
+        ("SpeedFirstAgent", SpeedFirstAgent),
+        ("HybridAgent", HybridAgent),
+        ("OptimalTimeAgent", OptimalTimeAgent),
+    ]:
+        print(agent_str, str(Agent().race(graph, start, destination, BUDGET)))
 
 
 def format_duration(minutes: int) -> str:
