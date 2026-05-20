@@ -23,13 +23,14 @@ class CustomJSONEncoder(json.JSONEncoder):
 
 def main():
     random.seed(123)
+
     graph = load_travel_graph("edges.csv", "nodes.csv")
-    start_id = "madrid"
-    destination_id = "amsterdam"
+    start_id = "paris"
+    destination_id = "warsaw"
     start = graph.get_node(start_id)
     destination = graph.get_node(destination_id)
     print(f"{start_id}->{destination_id}\n")
-    BUDGET = 10000.0
+    BUDGET = 600.0
     for agent_str, Agent in [
         ("BeelineAgent", BeelineAgent),
         ("MajorHubsAgent", MajorHubsAgent),

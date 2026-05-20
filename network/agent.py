@@ -458,7 +458,11 @@ class HybridAgent(TravelAgent):
                 (75 - bearing_difference(state.next_bearing(edge), target_bearing))
                 / 75,
             )
-            total_score = (speed_score + population_score + bearing_score) / 3
+            total_score = (
+                speed_score * 0.3286120911303299
+                + population_score * 0.44036547493453654
+                + bearing_score * 0.23102243393513386
+            )
 
             if total_score > max_score:
                 max_score_edge = edge

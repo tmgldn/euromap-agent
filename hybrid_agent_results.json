@@ -1,0 +1,1664 @@
+{
+  "rijeka_palma": {
+    "seed": 0,
+    "start": "rijeka",
+    "destination": "palma",
+    "distance_km": 1158.31,
+    "min_duration": 362,
+    "best_combinations": [
+      {
+        "speed_score": 0.3,
+        "population_score": 0.0,
+        "bearing_score": 0.7,
+        "duration": 362
+      }
+    ]
+  },
+  "coimbra_koblenz": {
+    "seed": 1,
+    "start": "coimbra",
+    "destination": "koblenz",
+    "distance_km": 1679.79,
+    "min_duration": 5820,
+    "best_combinations": [
+      {
+        "speed_score": 0.0,
+        "population_score": 0.5,
+        "bearing_score": 0.5,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.0,
+        "population_score": 0.6,
+        "bearing_score": 0.4,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.0,
+        "population_score": 0.7,
+        "bearing_score": 0.3,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.0,
+        "population_score": 0.8,
+        "bearing_score": 0.2,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.0,
+        "bearing_score": 0.9,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.1,
+        "bearing_score": 0.8,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.2,
+        "bearing_score": 0.7,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.3,
+        "bearing_score": 0.6,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.4,
+        "bearing_score": 0.5,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.5,
+        "bearing_score": 0.4,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.6,
+        "bearing_score": 0.3,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.7,
+        "bearing_score": 0.2,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.8,
+        "bearing_score": 0.1,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.9,
+        "bearing_score": 0.0,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.0,
+        "bearing_score": 0.8,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.1,
+        "bearing_score": 0.7,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.2,
+        "bearing_score": 0.6,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.3,
+        "bearing_score": 0.5,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.4,
+        "bearing_score": 0.4,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.5,
+        "bearing_score": 0.3,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.6,
+        "bearing_score": 0.2,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.7,
+        "bearing_score": 0.1,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.8,
+        "bearing_score": 0.0,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.0,
+        "bearing_score": 0.7,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.1,
+        "bearing_score": 0.6,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.2,
+        "bearing_score": 0.5,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.3,
+        "bearing_score": 0.4,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.4,
+        "bearing_score": 0.3,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.5,
+        "bearing_score": 0.2,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.6,
+        "bearing_score": 0.1,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.7,
+        "bearing_score": 0.0,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.0,
+        "bearing_score": 0.6,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.1,
+        "bearing_score": 0.5,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.2,
+        "bearing_score": 0.4,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.3,
+        "bearing_score": 0.3,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.4,
+        "bearing_score": 0.2,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.5,
+        "bearing_score": 0.1,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.6,
+        "bearing_score": 0.0,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.0,
+        "bearing_score": 0.5,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.1,
+        "bearing_score": 0.4,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.2,
+        "bearing_score": 0.3,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.3,
+        "bearing_score": 0.2,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.4,
+        "bearing_score": 0.1,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.5,
+        "bearing_score": 0.0,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.6,
+        "population_score": 0.0,
+        "bearing_score": 0.4,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.6,
+        "population_score": 0.1,
+        "bearing_score": 0.3,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.6,
+        "population_score": 0.2,
+        "bearing_score": 0.2,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.6,
+        "population_score": 0.3,
+        "bearing_score": 0.1,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.6,
+        "population_score": 0.4,
+        "bearing_score": 0.0,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.7,
+        "population_score": 0.0,
+        "bearing_score": 0.3,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.7,
+        "population_score": 0.1,
+        "bearing_score": 0.2,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.7,
+        "population_score": 0.2,
+        "bearing_score": 0.1,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.7,
+        "population_score": 0.3,
+        "bearing_score": 0.0,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.8,
+        "population_score": 0.0,
+        "bearing_score": 0.2,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.8,
+        "population_score": 0.1,
+        "bearing_score": 0.1,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.8,
+        "population_score": 0.2,
+        "bearing_score": 0.0,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.9,
+        "population_score": 0.0,
+        "bearing_score": 0.1,
+        "duration": 5820
+      },
+      {
+        "speed_score": 0.9,
+        "population_score": 0.1,
+        "bearing_score": 0.0,
+        "duration": 5820
+      },
+      {
+        "speed_score": 1.0,
+        "population_score": 0.0,
+        "bearing_score": 0.0,
+        "duration": 5820
+      }
+    ]
+  },
+  "prague_mykonos": {
+    "seed": 2,
+    "start": "prague",
+    "destination": "mykonos",
+    "distance_km": 1652.32,
+    "min_duration": 6093,
+    "best_combinations": [
+      {
+        "speed_score": 0.0,
+        "population_score": 0.0,
+        "bearing_score": 1.0,
+        "duration": 6093
+      },
+      {
+        "speed_score": 0.0,
+        "population_score": 0.1,
+        "bearing_score": 0.9,
+        "duration": 6093
+      },
+      {
+        "speed_score": 0.0,
+        "population_score": 0.2,
+        "bearing_score": 0.8,
+        "duration": 6093
+      },
+      {
+        "speed_score": 0.0,
+        "population_score": 0.3,
+        "bearing_score": 0.7,
+        "duration": 6093
+      },
+      {
+        "speed_score": 0.0,
+        "population_score": 0.4,
+        "bearing_score": 0.6,
+        "duration": 6093
+      },
+      {
+        "speed_score": 0.0,
+        "population_score": 0.5,
+        "bearing_score": 0.5,
+        "duration": 6093
+      },
+      {
+        "speed_score": 0.0,
+        "population_score": 0.6,
+        "bearing_score": 0.4,
+        "duration": 6093
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.0,
+        "bearing_score": 0.9,
+        "duration": 6093
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.1,
+        "bearing_score": 0.8,
+        "duration": 6093
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.2,
+        "bearing_score": 0.7,
+        "duration": 6093
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.3,
+        "bearing_score": 0.6,
+        "duration": 6093
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.4,
+        "bearing_score": 0.5,
+        "duration": 6093
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.5,
+        "bearing_score": 0.4,
+        "duration": 6093
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.6,
+        "bearing_score": 0.3,
+        "duration": 6093
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.0,
+        "bearing_score": 0.8,
+        "duration": 6093
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.1,
+        "bearing_score": 0.7,
+        "duration": 6093
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.2,
+        "bearing_score": 0.6,
+        "duration": 6093
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.3,
+        "bearing_score": 0.5,
+        "duration": 6093
+      }
+    ]
+  },
+  "geneva_timisoara": {
+    "seed": 3,
+    "start": "geneva",
+    "destination": "timisoara",
+    "distance_km": 1164.53,
+    "min_duration": 3007,
+    "best_combinations": [
+      {
+        "speed_score": 0.0,
+        "population_score": 0.7,
+        "bearing_score": 0.3,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.0,
+        "population_score": 0.8,
+        "bearing_score": 0.2,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.0,
+        "population_score": 0.9,
+        "bearing_score": 0.1,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.5,
+        "bearing_score": 0.4,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.6,
+        "bearing_score": 0.3,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.7,
+        "bearing_score": 0.2,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.8,
+        "bearing_score": 0.1,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.9,
+        "bearing_score": 0.0,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.2,
+        "bearing_score": 0.6,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.3,
+        "bearing_score": 0.5,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.4,
+        "bearing_score": 0.4,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.5,
+        "bearing_score": 0.3,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.6,
+        "bearing_score": 0.2,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.7,
+        "bearing_score": 0.1,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.8,
+        "bearing_score": 0.0,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.0,
+        "bearing_score": 0.7,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.1,
+        "bearing_score": 0.6,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.2,
+        "bearing_score": 0.5,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.3,
+        "bearing_score": 0.4,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.4,
+        "bearing_score": 0.3,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.5,
+        "bearing_score": 0.2,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.6,
+        "bearing_score": 0.1,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.7,
+        "bearing_score": 0.0,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.0,
+        "bearing_score": 0.6,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.1,
+        "bearing_score": 0.5,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.2,
+        "bearing_score": 0.4,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.3,
+        "bearing_score": 0.3,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.4,
+        "bearing_score": 0.2,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.5,
+        "bearing_score": 0.1,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.6,
+        "bearing_score": 0.0,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.0,
+        "bearing_score": 0.5,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.1,
+        "bearing_score": 0.4,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.2,
+        "bearing_score": 0.3,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.3,
+        "bearing_score": 0.2,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.4,
+        "bearing_score": 0.1,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.5,
+        "bearing_score": 0.0,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.6,
+        "population_score": 0.0,
+        "bearing_score": 0.4,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.6,
+        "population_score": 0.1,
+        "bearing_score": 0.3,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.6,
+        "population_score": 0.2,
+        "bearing_score": 0.2,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.6,
+        "population_score": 0.3,
+        "bearing_score": 0.1,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.6,
+        "population_score": 0.4,
+        "bearing_score": 0.0,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.7,
+        "population_score": 0.0,
+        "bearing_score": 0.3,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.7,
+        "population_score": 0.1,
+        "bearing_score": 0.2,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.7,
+        "population_score": 0.2,
+        "bearing_score": 0.1,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.7,
+        "population_score": 0.3,
+        "bearing_score": 0.0,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.8,
+        "population_score": 0.0,
+        "bearing_score": 0.2,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.8,
+        "population_score": 0.1,
+        "bearing_score": 0.1,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.8,
+        "population_score": 0.2,
+        "bearing_score": 0.0,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.9,
+        "population_score": 0.0,
+        "bearing_score": 0.1,
+        "duration": 3007
+      },
+      {
+        "speed_score": 0.9,
+        "population_score": 0.1,
+        "bearing_score": 0.0,
+        "duration": 3007
+      },
+      {
+        "speed_score": 1.0,
+        "population_score": 0.0,
+        "bearing_score": 0.0,
+        "duration": 3007
+      }
+    ]
+  },
+  "kars_constanta": {
+    "seed": 4,
+    "start": "kars",
+    "destination": "constanta",
+    "distance_km": 1248.82,
+    "min_duration": 2680,
+    "best_combinations": [
+      {
+        "speed_score": 0.0,
+        "population_score": 0.0,
+        "bearing_score": 1.0,
+        "duration": 2680
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.0,
+        "bearing_score": 0.9,
+        "duration": 2680
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.0,
+        "bearing_score": 0.8,
+        "duration": 2680
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.0,
+        "bearing_score": 0.7,
+        "duration": 2680
+      }
+    ]
+  },
+  "strasbourg_belgrade": {
+    "seed": 5,
+    "start": "strasbourg",
+    "destination": "belgrade",
+    "distance_km": 1053.93,
+    "min_duration": 2827,
+    "best_combinations": [
+      {
+        "speed_score": 0.0,
+        "population_score": 0.6,
+        "bearing_score": 0.4,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.0,
+        "population_score": 0.7,
+        "bearing_score": 0.3,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.3,
+        "bearing_score": 0.6,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.4,
+        "bearing_score": 0.5,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.5,
+        "bearing_score": 0.4,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.6,
+        "bearing_score": 0.3,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.7,
+        "bearing_score": 0.2,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.8,
+        "bearing_score": 0.1,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.9,
+        "bearing_score": 0.0,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.0,
+        "bearing_score": 0.8,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.1,
+        "bearing_score": 0.7,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.2,
+        "bearing_score": 0.6,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.3,
+        "bearing_score": 0.5,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.4,
+        "bearing_score": 0.4,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.5,
+        "bearing_score": 0.3,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.6,
+        "bearing_score": 0.2,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.7,
+        "bearing_score": 0.1,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.8,
+        "bearing_score": 0.0,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.0,
+        "bearing_score": 0.7,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.1,
+        "bearing_score": 0.6,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.2,
+        "bearing_score": 0.5,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.3,
+        "bearing_score": 0.4,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.4,
+        "bearing_score": 0.3,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.5,
+        "bearing_score": 0.2,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.6,
+        "bearing_score": 0.1,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.7,
+        "bearing_score": 0.0,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.0,
+        "bearing_score": 0.6,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.1,
+        "bearing_score": 0.5,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.2,
+        "bearing_score": 0.4,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.3,
+        "bearing_score": 0.3,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.4,
+        "bearing_score": 0.2,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.5,
+        "bearing_score": 0.1,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.6,
+        "bearing_score": 0.0,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.0,
+        "bearing_score": 0.5,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.1,
+        "bearing_score": 0.4,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.2,
+        "bearing_score": 0.3,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.3,
+        "bearing_score": 0.2,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.4,
+        "bearing_score": 0.1,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.5,
+        "bearing_score": 0.0,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.6,
+        "population_score": 0.0,
+        "bearing_score": 0.4,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.6,
+        "population_score": 0.1,
+        "bearing_score": 0.3,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.6,
+        "population_score": 0.2,
+        "bearing_score": 0.2,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.6,
+        "population_score": 0.3,
+        "bearing_score": 0.1,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.6,
+        "population_score": 0.4,
+        "bearing_score": 0.0,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.7,
+        "population_score": 0.0,
+        "bearing_score": 0.3,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.7,
+        "population_score": 0.1,
+        "bearing_score": 0.2,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.7,
+        "population_score": 0.2,
+        "bearing_score": 0.1,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.7,
+        "population_score": 0.3,
+        "bearing_score": 0.0,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.8,
+        "population_score": 0.0,
+        "bearing_score": 0.2,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.8,
+        "population_score": 0.1,
+        "bearing_score": 0.1,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.8,
+        "population_score": 0.2,
+        "bearing_score": 0.0,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.9,
+        "population_score": 0.0,
+        "bearing_score": 0.1,
+        "duration": 2827
+      },
+      {
+        "speed_score": 0.9,
+        "population_score": 0.1,
+        "bearing_score": 0.0,
+        "duration": 2827
+      },
+      {
+        "speed_score": 1.0,
+        "population_score": 0.0,
+        "bearing_score": 0.0,
+        "duration": 2827
+      }
+    ]
+  },
+  "nynashamn_liege": {
+    "seed": 6,
+    "start": "nynashamn",
+    "destination": "liege",
+    "distance_km": 1210.03,
+    "min_duration": 3417,
+    "best_combinations": [
+      {
+        "speed_score": 0.0,
+        "population_score": 1.0,
+        "bearing_score": 0.0,
+        "duration": 3417
+      }
+    ]
+  },
+  "bialystok_lancaster": {
+    "seed": 7,
+    "start": "bialystok",
+    "destination": "lancaster",
+    "distance_km": 1706.63,
+    "min_duration": 5859,
+    "best_combinations": [
+      {
+        "speed_score": 0.0,
+        "population_score": 0.0,
+        "bearing_score": 1.0,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.0,
+        "population_score": 0.1,
+        "bearing_score": 0.9,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.0,
+        "population_score": 0.2,
+        "bearing_score": 0.8,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.0,
+        "population_score": 0.3,
+        "bearing_score": 0.7,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.0,
+        "population_score": 0.4,
+        "bearing_score": 0.6,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.0,
+        "population_score": 0.5,
+        "bearing_score": 0.5,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.0,
+        "population_score": 0.6,
+        "bearing_score": 0.4,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.0,
+        "population_score": 0.7,
+        "bearing_score": 0.3,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.0,
+        "population_score": 0.8,
+        "bearing_score": 0.2,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.0,
+        "bearing_score": 0.9,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.1,
+        "bearing_score": 0.8,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.2,
+        "bearing_score": 0.7,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.3,
+        "bearing_score": 0.6,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.4,
+        "bearing_score": 0.5,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.5,
+        "bearing_score": 0.4,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.6,
+        "bearing_score": 0.3,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.1,
+        "population_score": 0.7,
+        "bearing_score": 0.2,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.0,
+        "bearing_score": 0.8,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.1,
+        "bearing_score": 0.7,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.2,
+        "bearing_score": 0.6,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.3,
+        "bearing_score": 0.5,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.4,
+        "bearing_score": 0.4,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.5,
+        "bearing_score": 0.3,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.6,
+        "bearing_score": 0.2,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.7,
+        "bearing_score": 0.1,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.0,
+        "bearing_score": 0.7,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.1,
+        "bearing_score": 0.6,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.2,
+        "bearing_score": 0.5,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.3,
+        "bearing_score": 0.4,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.4,
+        "bearing_score": 0.3,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.5,
+        "bearing_score": 0.2,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.6,
+        "bearing_score": 0.1,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.7,
+        "bearing_score": 0.0,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.0,
+        "bearing_score": 0.6,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.1,
+        "bearing_score": 0.5,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.2,
+        "bearing_score": 0.4,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.3,
+        "bearing_score": 0.3,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.4,
+        "bearing_score": 0.2,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.5,
+        "bearing_score": 0.1,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.6,
+        "bearing_score": 0.0,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.0,
+        "bearing_score": 0.5,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.1,
+        "bearing_score": 0.4,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.2,
+        "bearing_score": 0.3,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.3,
+        "bearing_score": 0.2,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.4,
+        "bearing_score": 0.1,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.5,
+        "bearing_score": 0.0,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.6,
+        "population_score": 0.3,
+        "bearing_score": 0.1,
+        "duration": 5859
+      },
+      {
+        "speed_score": 0.6,
+        "population_score": 0.4,
+        "bearing_score": 0.0,
+        "duration": 5859
+      }
+    ]
+  },
+  "porto_timisoara": {
+    "seed": 8,
+    "start": "porto",
+    "destination": "timisoara",
+    "distance_km": 2447.2,
+    "min_duration": 4395,
+    "best_combinations": [
+      {
+        "speed_score": 0.1,
+        "population_score": 0.9,
+        "bearing_score": 0.0,
+        "duration": 4395
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.7,
+        "bearing_score": 0.1,
+        "duration": 4395
+      },
+      {
+        "speed_score": 0.2,
+        "population_score": 0.8,
+        "bearing_score": 0.0,
+        "duration": 4395
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.6,
+        "bearing_score": 0.1,
+        "duration": 4395
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.7,
+        "bearing_score": 0.0,
+        "duration": 4395
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.6,
+        "bearing_score": 0.0,
+        "duration": 4395
+      }
+    ]
+  },
+  "odense_sligo": {
+    "seed": 9,
+    "start": "odense",
+    "destination": "sligo",
+    "distance_km": 1210.53,
+    "min_duration": 2995,
+    "best_combinations": [
+      {
+        "speed_score": 0.3,
+        "population_score": 0.6,
+        "bearing_score": 0.1,
+        "duration": 2995
+      },
+      {
+        "speed_score": 0.3,
+        "population_score": 0.7,
+        "bearing_score": 0.0,
+        "duration": 2995
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.4,
+        "bearing_score": 0.2,
+        "duration": 2995
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.5,
+        "bearing_score": 0.1,
+        "duration": 2995
+      },
+      {
+        "speed_score": 0.4,
+        "population_score": 0.6,
+        "bearing_score": 0.0,
+        "duration": 2995
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.1,
+        "bearing_score": 0.4,
+        "duration": 2995
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.2,
+        "bearing_score": 0.3,
+        "duration": 2995
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.3,
+        "bearing_score": 0.2,
+        "duration": 2995
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.4,
+        "bearing_score": 0.1,
+        "duration": 2995
+      },
+      {
+        "speed_score": 0.5,
+        "population_score": 0.5,
+        "bearing_score": 0.0,
+        "duration": 2995
+      },
+      {
+        "speed_score": 0.6,
+        "population_score": 0.1,
+        "bearing_score": 0.3,
+        "duration": 2995
+      },
+      {
+        "speed_score": 0.6,
+        "population_score": 0.2,
+        "bearing_score": 0.2,
+        "duration": 2995
+      },
+      {
+        "speed_score": 0.6,
+        "population_score": 0.3,
+        "bearing_score": 0.1,
+        "duration": 2995
+      },
+      {
+        "speed_score": 0.6,
+        "population_score": 0.4,
+        "bearing_score": 0.0,
+        "duration": 2995
+      },
+      {
+        "speed_score": 0.7,
+        "population_score": 0.1,
+        "bearing_score": 0.2,
+        "duration": 2995
+      },
+      {
+        "speed_score": 0.7,
+        "population_score": 0.2,
+        "bearing_score": 0.1,
+        "duration": 2995
+      },
+      {
+        "speed_score": 0.7,
+        "population_score": 0.3,
+        "bearing_score": 0.0,
+        "duration": 2995
+      },
+      {
+        "speed_score": 0.8,
+        "population_score": 0.1,
+        "bearing_score": 0.1,
+        "duration": 2995
+      },
+      {
+        "speed_score": 0.8,
+        "population_score": 0.2,
+        "bearing_score": 0.0,
+        "duration": 2995
+      },
+      {
+        "speed_score": 0.9,
+        "population_score": 0.1,
+        "bearing_score": 0.0,
+        "duration": 2995
+      }
+    ]
+  }
+}
