@@ -122,8 +122,11 @@ def main():
         nodes_with_edges = []
         for node_id in graph._nodes_data:
             node = graph.get_node(node_id)
-            if len(graph.get_edges(node)) > 0:
-                nodes_with_edges.append(node_id)
+            try:
+                if len(graph.get_edges(node)) > 0:
+                    nodes_with_edges.append(node_id)
+            except:
+                pass
 
         start_node_id = None
         destination_node_id = None

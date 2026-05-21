@@ -174,7 +174,8 @@ class RaceSummaryEdge:
         return f"{round(self.duration / 60)}h{emoji}€{self.euros:.0f}"
 
 
-START_TIME: int = 12 * 60
+# taken from series 1, episode 1, 7:17
+START_TIME: int = 14 * 60
 
 
 class RaceSummary:

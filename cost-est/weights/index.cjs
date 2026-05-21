@@ -1,3 +1,4 @@
+const S = require("simple-statistics");
 const combos = require("../../optimal_weight_combos.json");
 
 const byPair = {};
@@ -20,8 +21,31 @@ for (const [k, v] of Object.entries(byPair)) {
   ]);
 }
 
-console.log({
-  speed: grouped.reduce((a, b) => a + b[0], 0) / grouped.length,
-  population: grouped.reduce((a, b) => a + b[1], 0) / grouped.length,
-  bearing: grouped.reduce((a, b) => a + b[2], 0) / grouped.length,
-});
+const speed = new Array(grouped.length);
+const population = new Array(grouped.length);
+const bearing = new Array(grouped.length);
+
+for (const [i, [s, p, b]] of grouped.entries()) {
+  speed[i] = s;
+  population[i] = p;
+  bearing[i] = b;
+}
+
+for (const [label, list] of Object.entries({
+  speed,
+  population,
+  bearing,
+})) {
+  const mean = S.mean(list);
+  const stddev = S.sampleStandardDeviation(list);
+  const median = S.median(list);
+  const p25 = S.quantile(list, 0.25);
+  const p75 = S.quantile(list, 0.75);
+  console.log(label, {
+    mean,
+    stddev,
+    median,
+    p25,
+    p75,
+  });
+}

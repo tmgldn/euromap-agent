@@ -12,7 +12,8 @@
   "type": "commonjs",
   "dependencies": {
     "haversine-distance": "^1.2.4",
-    "neat-csv": "^7.0.0"
+    "neat-csv": "^7.0.0",
+    "simple-statistics": "^7.8.9"
   },
   "devDependencies": {
     "@types/node": "^25.8.0"
